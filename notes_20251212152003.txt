@@ -1,0 +1,80 @@
+12.12 2:43 PM
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Amit Patel</h1>
+        <p>Future Web Developer</p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hi! I am Amit. I am learning HTML, CSS and JavaScript. This is my first web project.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML Basics</li>
+            <li>CSS Basics</li>
+            <li>JavaScript (Learning)</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>contect me 9752613776</h2>
+        <p>Email: amitpatelc</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Amit Portfolio</p>
+    </footer>
+
+</body>
+</html>
+
+CSS (style.css)
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #333;
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+
+---
+
+
